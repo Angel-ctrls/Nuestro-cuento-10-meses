@@ -1,0 +1,1 @@
+Renombra tus fotos como 01.jpg, 02.jpg ... 07.jpg y colócalas en esta carpeta. Puedes agregar más si luego ampliamos la galería.
